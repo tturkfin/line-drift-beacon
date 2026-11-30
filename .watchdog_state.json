@@ -1,4 +1,4 @@
 {
- "sig": "The laptop has not checked in for # hours (limit right now is #h). Nothing is running.",
- "at": "2026-11-30T09:41:40.828761+00:00"
+ "sig": "It is running on BATTERY.|guard has not run in # hours|picksheet last read # hours ago - the Splash session may have expired",
+ "at": "2026-11-30T23:15:06.774709+00:00"
 }
