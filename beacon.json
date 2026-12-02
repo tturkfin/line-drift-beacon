@@ -1,18 +1,18 @@
 {
- "written": "2026-12-02T04:19:20+00:00",
- "guard_age_min": 277.1,
- "guard_done_min": 0.1,
- "listener_age_min": 0.1,
- "listener_done_min": 0.0,
+ "written": "2026-12-02T06:05:35+00:00",
+ "guard_age_min": 106.2,
+ "guard_done_min": 106.4,
+ "listener_age_min": 0.2,
+ "listener_done_min": 0.1,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 0,
  "on_ac": true,
  "in_window": false,
  "problems": [
-  "guard has not run in 4.6 hours"
+  "guard has not run in 1.8 hours"
  ],
  "notes": [
-  "Splash login expires in 4.8 days"
+  "Splash login expires in 4.7 days"
  ]
 }
