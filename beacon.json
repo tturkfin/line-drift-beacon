@@ -1,7 +1,7 @@
 {
- "written": "2026-12-05T14:57:04+00:00",
- "guard_age_min": 10.0,
- "guard_done_min": 10.1,
+ "written": "2026-12-05T15:37:04+00:00",
+ "guard_age_min": 5.0,
+ "guard_done_min": 5.1,
  "listener_age_min": 0.1,
  "listener_done_min": 0.0,
  "tasks_total": 9,
@@ -11,6 +11,6 @@
  "in_window": true,
  "problems": [],
  "notes": [
-  "Splash login expires in 1.4 days"
+  "Splash login expires in 1.3 days"
  ]
 }
