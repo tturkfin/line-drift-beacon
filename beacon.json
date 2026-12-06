@@ -1,18 +1,16 @@
 {
- "written": "2026-12-06T22:07:49+00:00",
- "guard_age_min": 50.6,
- "guard_done_min": 0.2,
- "listener_age_min": 0.2,
- "listener_done_min": 0.2,
+ "written": "2026-12-06T23:17:05+00:00",
+ "guard_age_min": 15.0,
+ "guard_done_min": 0.1,
+ "listener_age_min": 0.1,
+ "listener_done_min": 0.1,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 5,
- "on_ac": false,
+ "on_ac": true,
  "in_window": false,
  "problems": [],
  "notes": [
-  "guard last ran 51 min ago (expected within ~15)",
-  "Splash login expires in 0.1 days",
-  "running on BATTERY - plug in before the window, or Windows will suspend the scheduled tasks once the standby drain budget runs out and nothing will run until you open the lid"
+  "Splash login expires in 0.0 days"
  ]
 }
