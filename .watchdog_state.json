@@ -1,4 +1,4 @@
 {
- "sig": "It is running on BATTERY.",
- "at": "2026-12-06T23:10:35.970278+00:00"
+ "sig": "It is running on BATTERY.|The laptop has not checked in for # hours (limit right now is #h). Nothing is running.",
+ "at": "2026-12-07T16:06:55.664578+00:00"
 }
