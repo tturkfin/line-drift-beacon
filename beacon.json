@@ -1,7 +1,7 @@
 {
- "written": "2026-12-08T03:57:05+00:00",
- "guard_age_min": 9.4,
- "guard_done_min": 9.5,
+ "written": "2026-12-08T05:17:06+00:00",
+ "guard_age_min": 14.4,
+ "guard_done_min": 14.5,
  "listener_age_min": 0.1,
  "listener_done_min": 0.1,
  "tasks_total": 9,
@@ -10,7 +10,7 @@
  "on_ac": true,
  "in_window": false,
  "problems": [
-  "picksheet last read 27 hours ago - the Splash session may have expired"
+  "picksheet last read 28 hours ago - the Splash session may have expired"
  ],
  "notes": []
 }
