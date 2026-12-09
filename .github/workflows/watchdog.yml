@@ -43,11 +43,22 @@ jobs:
           STATE = ROOT / ".watchdog_state.json"
           now = dt.datetime.now(dt.timezone.utc)
 
-          # Pacific without pytz: PDT is UTC-7 roughly Mar-Nov, PST UTC-8.
-          # Being an hour off only shifts the window edge, never the alarm.
-          pac = now - dt.timedelta(hours=7)
-          in_window = ((pac.weekday() == 4 and pac.hour >= 15)   # Fri 3pm on
-                       or pac.weekday() == 5)                     # all Saturday
+          # The laptop's beacon says which rules are on and when silence matters.
+          # Bowl season: "urgent_windows" lists the hours before each kickoff, so
+          # this keeps working even if the laptop died before a window opened.
+          # Regular season: the Fri 3pm - Sat midnight clock, as always.
+          try:
+              B = json.loads((ROOT / "beacon.json").read_text())
+          except Exception:
+              B = {}
+          if B.get("rules") == "postseason":
+              in_window = any(dt.datetime.fromisoformat(x) <= now <= dt.datetime.fromisoformat(y)
+                              for x, y in (B.get("urgent_windows") or []))
+          else:
+              # PDT is UTC-7, PST UTC-8. An hour off only shifts the window edge.
+              pac = now - dt.timedelta(hours=7)
+              in_window = ((pac.weekday() == 4 and pac.hour >= 15)
+                           or pac.weekday() == 5)
           bar = 45 if in_window else 240                          # minutes
 
           problems, age = [], None
@@ -60,7 +71,8 @@ jobs:
                       f"The laptop has not checked in for {age/60:.1f} hours "
                       f"(limit right now is {bar/60:.1f}h). Nothing is running.")
               problems += list(b.get("problems") or [])
-              if b.get("on_ac") is False:
+              # bowl season: on battery is only worth a text when a kickoff is near
+              if b.get("on_ac") is False and (in_window or b.get("rules") != "postseason"):
                   problems.append("It is running on BATTERY.")
           except Exception as e:
               problems.append(f"Could not even read the beacon file: {e}")
@@ -82,7 +94,7 @@ jobs:
           # every 30-minute run. Re-alert sooner inside the window, where an
           # outage costs money, than midweek.
           sig = "|".join(sorted(re.sub(r"\d+(?:\.\d+)?", "#", p) for p in problems))
-          repeat_h = 2 if in_window else 6
+          repeat_h = B.get("repeat_hours") or (2 if in_window else 6)
           try:
               old = json.loads(STATE.read_text())
               same = old.get("sig") == sig
@@ -139,7 +151,9 @@ jobs:
                                "and tells you what it picked.")
               body += ["", "<b>Do this:</b>"]
               body += [f"{i}. {t}" for i, t in enumerate(steps, 1)]
-              if "down" in need:
+              if "down" in need and B.get("rules") == "postseason":
+                  body += ["", "Picks already saved on Splash stay saved."]
+              elif "down" in need:
                   body += ["", "Your picks are not being changed while this is broken."]
           text = "\n".join(body)
 
