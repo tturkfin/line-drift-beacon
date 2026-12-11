@@ -1,14 +1,14 @@
 {
- "written": "2026-12-11T03:58:20+00:00",
- "guard_age_min": 292.2,
- "guard_done_min": 291.7,
- "listener_age_min": 0.2,
- "listener_done_min": 0.0,
+ "written": "2026-12-11T05:17:11+00:00",
+ "guard_age_min": 15.0,
+ "guard_done_min": 0.1,
+ "listener_age_min": 0.1,
+ "listener_done_min": 0.1,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 42,
  "on_ac": true,
- "in_window": false,
+ "in_window": true,
  "rules": "postseason",
  "urgent_windows": [
   [
@@ -134,8 +134,6 @@
  ],
  "repeat_hours": 24,
  "games_upcoming": 42,
- "problems": [
-  "guard has not run in 4.9 hours"
- ],
+ "problems": [],
  "notes": []
 }
