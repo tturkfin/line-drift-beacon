@@ -1,9 +1,9 @@
 {
- "written": "2026-12-12T00:32:44+00:00",
- "guard_age_min": 135.6,
- "guard_done_min": 135.7,
- "listener_age_min": 0.2,
- "listener_done_min": 0.1,
+ "written": "2026-12-12T00:57:01+00:00",
+ "guard_age_min": 10.0,
+ "guard_done_min": 9.9,
+ "listener_age_min": 2.0,
+ "listener_done_min": 2.0,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 42,
@@ -134,8 +134,6 @@
  ],
  "repeat_hours": 24,
  "games_upcoming": 42,
- "problems": [
-  "guard has not run in 2.3 hours"
- ],
+ "problems": [],
  "notes": []
 }
