@@ -1,8 +1,8 @@
 {
- "written": "2026-12-13T23:37:05+00:00",
- "guard_age_min": 5.0,
- "guard_done_min": 5.1,
- "listener_age_min": 0.1,
+ "written": "2026-12-14T01:11:53+00:00",
+ "guard_age_min": 54.7,
+ "guard_done_min": 0.1,
+ "listener_age_min": 0.2,
  "listener_done_min": 0.1,
  "tasks_total": 9,
  "tasks_not_ready": [],
@@ -131,5 +131,7 @@
  "repeat_hours": 24,
  "games_upcoming": 40,
  "problems": [],
- "notes": []
+ "notes": [
+  "guard last ran 55 min ago (expected within ~15)"
+ ]
 }
