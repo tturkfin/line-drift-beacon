@@ -1,4 +1,4 @@
 {
- "sig": "scheduled task(s) missing: LineDrift Listener, LineDrift Guard, LineDrift Odds Snapshot, LineDrift Friday Board, LineDrift Tuesday Lock Read, LineDrift Ping Friday, LineDrift Ping Saturday, LineDrift Beacon, LineDrift Stay Awake",
- "at": "2026-12-17T12:45:25.632170+00:00"
+ "sig": "The laptop has not checked in for # hours (limit right now is #h). Nothing is running.|scheduled task(s) missing: LineDrift Listener, LineDrift Guard, LineDrift Odds Snapshot, LineDrift Friday Board, LineDrift Tuesday Lock Read, LineDrift Ping Friday, LineDrift Ping Saturday, LineDrift Beacon, LineDrift Stay Awake",
+ "at": "2026-12-17T18:16:51.139256+00:00"
 }
