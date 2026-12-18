@@ -1,4 +1,4 @@
 {
- "sig": "The laptop has not checked in for # hours (limit right now is #h). Nothing is running.",
- "at": "2026-12-18T14:53:21.198691+00:00"
+ "sig": "guard has not run in # hours",
+ "at": "2026-12-18T19:37:15.578002+00:00"
 }
