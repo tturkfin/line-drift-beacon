@@ -1,7 +1,7 @@
 {
- "written": "2026-12-20T06:37:17+00:00",
- "guard_age_min": 5.0,
- "guard_done_min": 5.3,
+ "written": "2026-12-20T07:17:19+00:00",
+ "guard_age_min": 15.0,
+ "guard_done_min": 0.2,
  "listener_age_min": 0.3,
  "listener_done_min": 0.2,
  "tasks_total": 9,
