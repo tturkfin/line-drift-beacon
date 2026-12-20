@@ -1,12 +1,12 @@
 {
- "written": "2026-12-20T01:17:06+00:00",
- "guard_age_min": 15.0,
- "guard_done_min": 15.1,
+ "written": "2026-12-20T02:37:06+00:00",
+ "guard_age_min": 5.0,
+ "guard_done_min": 5.1,
  "listener_age_min": 0.1,
  "listener_done_min": 0.1,
  "tasks_total": 9,
  "tasks_not_ready": [],
- "pick_count": 43,
+ "pick_count": 44,
  "on_ac": true,
  "in_window": false,
  "rules": "postseason",
@@ -76,16 +76,8 @@
    "2026-12-30T20:00+00:00"
   ],
   [
-   "2026-12-31T14:00+00:00",
-   "2026-12-31T20:45+00:00"
-  ],
-  [
-   "2026-12-31T21:30+00:00",
-   "2027-01-01T00:30+00:00"
-  ],
-  [
-   "2027-01-01T18:00+00:00",
-   "2027-01-01T21:00+00:00"
+   "2026-12-31T13:00+00:00",
+   "2027-01-02T01:00+00:00"
   ],
   [
    "2027-01-02T14:00+00:00",
@@ -97,7 +89,7 @@
   ]
  ],
  "repeat_hours": 24,
- "games_upcoming": 32,
+ "games_upcoming": 34,
  "problems": [],
  "notes": []
 }
