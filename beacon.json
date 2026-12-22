@@ -1,20 +1,16 @@
 {
- "written": "2026-12-22T21:37:05+00:00",
- "guard_age_min": 5.0,
- "guard_done_min": 5.1,
- "listener_age_min": 0.1,
- "listener_done_min": 0.1,
+ "written": "2026-12-22T22:17:14+00:00",
+ "guard_age_min": 15.0,
+ "guard_done_min": 0.2,
+ "listener_age_min": 0.2,
+ "listener_done_min": 0.2,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 46,
- "on_ac": true,
+ "on_ac": false,
  "in_window": true,
  "rules": "postseason",
  "urgent_windows": [
-  [
-   "2026-12-22T19:00+00:00",
-   "2026-12-22T22:00+00:00"
-  ],
   [
    "2026-12-22T22:30+00:00",
    "2026-12-23T01:30+00:00"
@@ -97,7 +93,9 @@
   ]
  ],
  "repeat_hours": 24,
- "games_upcoming": 32,
+ "games_upcoming": 31,
  "problems": [],
- "notes": []
+ "notes": [
+  "running on BATTERY - plug in before the window, or Windows will suspend the scheduled tasks once the standby drain budget runs out and nothing will run until you open the lid"
+ ]
 }
