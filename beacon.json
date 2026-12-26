@@ -1,9 +1,9 @@
 {
- "written": "2026-12-26T02:57:02+00:00",
- "guard_age_min": 10.0,
- "guard_done_min": 10.0,
- "listener_age_min": 0.0,
- "listener_done_min": 1.9,
+ "written": "2026-12-26T05:29:21+00:00",
+ "guard_age_min": 132.0,
+ "guard_done_min": 0.2,
+ "listener_age_min": 0.3,
+ "listener_done_min": 0.2,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 46,
@@ -74,7 +74,9 @@
  ],
  "repeat_hours": 24,
  "games_upcoming": 24,
- "problems": [],
+ "problems": [
+  "guard has not run in 2.2 hours"
+ ],
  "notes": [
   "running on BATTERY - plug in before the window, or Windows will suspend the scheduled tasks once the standby drain budget runs out and nothing will run until you open the lid"
  ]
