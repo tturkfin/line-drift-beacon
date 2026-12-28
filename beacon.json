@@ -1,7 +1,7 @@
 {
- "written": "2026-12-28T18:37:13+00:00",
- "guard_age_min": 5.0,
- "guard_done_min": 5.1,
+ "written": "2026-12-28T19:17:14+00:00",
+ "guard_age_min": 14.8,
+ "guard_done_min": 0.2,
  "listener_age_min": 0.2,
  "listener_done_min": 0.2,
  "tasks_total": 9,
@@ -12,7 +12,7 @@
  "rules": "postseason",
  "urgent_windows": [
   [
-   "2026-12-28T16:00+00:00",
+   "2026-12-28T19:00+00:00",
    "2026-12-28T22:00+00:00"
   ],
   [
@@ -69,7 +69,7 @@
   ]
  ],
  "repeat_hours": 24,
- "games_upcoming": 19,
+ "games_upcoming": 18,
  "problems": [],
  "notes": [
   "running on BATTERY - plug in before the window, or Windows will suspend the scheduled tasks once the standby drain budget runs out and nothing will run until you open the lid"
