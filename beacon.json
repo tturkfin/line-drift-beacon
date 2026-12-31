@@ -1,9 +1,9 @@
 {
- "written": "2026-12-31T20:27:59+00:00",
- "guard_age_min": 670.2,
- "guard_done_min": 671.0,
- "listener_age_min": 0.8,
- "listener_done_min": 0.7,
+ "written": "2026-12-31T20:57:02+00:00",
+ "guard_age_min": 9.9,
+ "guard_done_min": 9.9,
+ "listener_age_min": 0.0,
+ "listener_done_min": 2.0,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 46,
@@ -11,10 +11,6 @@
  "in_window": true,
  "rules": "postseason",
  "urgent_windows": [
-  [
-   "2026-12-31T17:45+00:00",
-   "2026-12-31T20:45+00:00"
-  ],
   [
    "2026-12-31T21:30+00:00",
    "2027-01-01T00:30+00:00"
@@ -41,13 +37,9 @@
   ]
  ],
  "repeat_hours": 24,
- "games_upcoming": 9,
- "problems": [
-  "guard has not run in 11.2 hours",
-  "the listener is starting but not finishing: last start 0 min ago, last clean finish 11.0 hours ago - it is crashing mid-cycle"
- ],
+ "games_upcoming": 8,
+ "problems": [],
  "notes": [
-  "picksheet last read 18.6 hours ago",
   "running on BATTERY - plug in before the window, or Windows will suspend the scheduled tasks once the standby drain budget runs out and nothing will run until you open the lid"
  ]
 }
