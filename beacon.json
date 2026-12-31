@@ -1,9 +1,9 @@
 {
- "written": "2026-12-31T01:57:21+00:00",
- "guard_age_min": 7.4,
- "guard_done_min": 7.4,
- "listener_age_min": 0.0,
- "listener_done_min": 2.2,
+ "written": "2026-12-31T08:39:44+00:00",
+ "guard_age_min": 367.5,
+ "guard_done_min": 0.1,
+ "listener_age_min": 0.2,
+ "listener_done_min": 0.2,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 46,
@@ -42,6 +42,9 @@
  ],
  "repeat_hours": 24,
  "games_upcoming": 11,
- "problems": [],
+ "problems": [
+  "guard has not run in 6.1 hours",
+  "the listener is starting but not finishing: last start 0 min ago, last clean finish 6.1 hours ago - it is crashing mid-cycle"
+ ],
  "notes": []
 }
