@@ -1,20 +1,16 @@
 {
- "written": "2027-01-01T00:17:14+00:00",
- "guard_age_min": 15.0,
- "guard_done_min": 0.2,
- "listener_age_min": 0.2,
- "listener_done_min": 0.2,
+ "written": "2027-01-01T13:37:08+00:00",
+ "guard_age_min": 4.6,
+ "guard_done_min": 4.7,
+ "listener_age_min": 0.1,
+ "listener_done_min": 0.1,
  "tasks_total": 9,
  "tasks_not_ready": [],
  "pick_count": 46,
- "on_ac": false,
+ "on_ac": true,
  "in_window": true,
  "rules": "postseason",
  "urgent_windows": [
-  [
-   "2026-12-31T21:30+00:00",
-   "2027-01-01T00:30+00:00"
-  ],
   [
    "2027-01-01T14:00+00:00",
    "2027-01-01T17:00+00:00"
@@ -37,9 +33,9 @@
   ]
  ],
  "repeat_hours": 24,
- "games_upcoming": 8,
+ "games_upcoming": 7,
  "problems": [],
  "notes": [
-  "running on BATTERY - plug in before the window, or Windows will suspend the scheduled tasks once the standby drain budget runs out and nothing will run until you open the lid"
+  "Splash login expires in 4.5 days"
  ]
 }
