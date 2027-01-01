@@ -1,7 +1,7 @@
 {
- "written": "2027-01-01T20:37:07+00:00",
- "guard_age_min": 5.0,
- "guard_done_min": 5.1,
+ "written": "2027-01-01T21:17:07+00:00",
+ "guard_age_min": 15.0,
+ "guard_done_min": 0.1,
  "listener_age_min": 0.1,
  "listener_done_min": 0.1,
  "tasks_total": 9,
@@ -11,10 +11,6 @@
  "in_window": true,
  "rules": "postseason",
  "urgent_windows": [
-  [
-   "2027-01-01T18:00+00:00",
-   "2027-01-01T21:00+00:00"
-  ],
   [
    "2027-01-01T22:00+00:00",
    "2027-01-02T01:00+00:00"
@@ -29,7 +25,7 @@
   ]
  ],
  "repeat_hours": 24,
- "games_upcoming": 6,
+ "games_upcoming": 5,
  "problems": [],
  "notes": [
   "Splash login expires in 4.2 days"
